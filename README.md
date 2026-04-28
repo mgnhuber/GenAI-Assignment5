@@ -1,5 +1,8 @@
 # Assignment 5: Business Hours Overlap Calculator Skill
 
+## Video Overview
+https://youtu.be/CHogg78gQjs
+
 ## What The Skill Does
 
 This project includes a Codex-style project-level skill named `business-hours-overlap-calculator`.
